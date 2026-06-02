@@ -78,7 +78,7 @@ export default function Signup() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="e.g. harish@propvia.ai"
+              placeholder="e.g. harish@acreai.io"
               className="w-full glass-input rounded-xl pl-10 pr-4 py-3 text-xs focus:outline-none"
             />
           </div>

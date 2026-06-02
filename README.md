@@ -1,7 +1,7 @@
-# Propvia + AI 🏢🤖
+# AcreAI 🏢🤖
 ### Full-Stack AI Property Ingestion, Compliance Auditor & Conversational RAG Explorer
 
-Propvia + AI is a startup-ready, enterprise-grade AI Property Intelligence Platform. It processes real-world property documents (Lease Agreements, HOA Bylaws, Physical Inspection Hazards, Mortgage Closing Disclosures), builds a highly accurate semantic index utilizing a local vector similarity mathematical engine, extracts key compliance clauses, and hosts a live conversational chatbot with grounded citation snippets. 
+AcreAI is a startup-ready, enterprise-grade AI Property Intelligence Platform. It processes real-world property documents (Lease Agreements, HOA Bylaws, Physical Inspection Hazards, Mortgage Closing Disclosures), builds a highly accurate semantic index utilizing a local vector similarity mathematical engine, extracts key compliance clauses, and hosts a live conversational chatbot with grounded citation snippets. 
 
 The application is styled with a premium, glassmorphic dark-mode interface that simulates modern SaaS platforms.
 
@@ -94,9 +94,9 @@ graph TD
 ## 🔒 Simulated Role Testing Cheat-Sheet
 When logging into the Auth Portal, type these email addresses to instantly simulate specific security access models:
 
-- **Owner**: `owner@propvia.ai` (Full dashboard access, budgets, edits, and deletions)
-- **Analyst**: `analyst@propvia.ai` (Full index access and edits, but property deletion is blocked)
-- **Auditor**: `auditor@propvia.ai` (Read-only access; financial area charts, carrying cash flows, and upload buttons are securely restricted and hidden)
+- **Owner**: `owner@acreai.io` (Full dashboard access, budgets, edits, and deletions)
+- **Analyst**: `analyst@acreai.io` (Full index access and edits, but property deletion is blocked)
+- **Auditor**: `auditor@acreai.io` (Read-only access; financial area charts, carrying cash flows, and upload buttons are securely restricted and hidden)
 
 ---
 

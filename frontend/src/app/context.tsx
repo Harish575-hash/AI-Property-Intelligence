@@ -34,9 +34,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   useEffect(() => {
     // Load session from local storage on client load
-    const storedUser = localStorage.getItem("propvia_ai_user");
-    const storedToken = localStorage.getItem("propvia_ai_token");
-    const storedRole = localStorage.getItem("propvia_ai_role");
+    const storedUser = localStorage.getItem("acreai_user");
+    const storedToken = localStorage.getItem("acreai_token");
+    const storedRole = localStorage.getItem("acreai_role");
 
     if (storedUser && storedToken) {
       setUser(JSON.parse(storedUser));
@@ -46,7 +46,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // Mock login default so recruiters aren't blocked by auth forms!
       const defaultUser: UserProfile = {
         id: "demo-user-12345",
-        email: "guest.owner@propvia-portfolio.ai",
+        email: "guest.owner@acreai.io",
         name: "Guest Owner",
         role: "Owner"
       };
@@ -55,9 +55,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setUser(defaultUser);
       setToken(defaultToken);
       setRole("Owner");
-      localStorage.setItem("propvia_ai_user", JSON.stringify(defaultUser));
-      localStorage.setItem("propvia_ai_token", defaultToken);
-      localStorage.setItem("propvia_ai_role", "Owner");
+      localStorage.setItem("acreai_user", JSON.stringify(defaultUser));
+      localStorage.setItem("acreai_token", defaultToken);
+      localStorage.setItem("acreai_role", "Owner");
     }
     setIsLoading(false);
   }, []);
@@ -75,9 +75,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setToken(data.token);
         setRole(data.user.role);
         
-        localStorage.setItem("propvia_ai_user", JSON.stringify(data.user));
-        localStorage.setItem("propvia_ai_token", data.token);
-        localStorage.setItem("propvia_ai_role", data.user.role);
+        localStorage.setItem("acreai_user", JSON.stringify(data.user));
+        localStorage.setItem("acreai_token", data.token);
+        localStorage.setItem("acreai_role", data.user.role);
         return true;
       }
     } catch (e) {
@@ -99,9 +99,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setToken(data.token);
         setRole(data.user.role);
         
-        localStorage.setItem("propvia_ai_user", JSON.stringify(data.user));
-        localStorage.setItem("propvia_ai_token", data.token);
-        localStorage.setItem("propvia_ai_role", data.user.role);
+        localStorage.setItem("acreai_user", JSON.stringify(data.user));
+        localStorage.setItem("acreai_token", data.token);
+        localStorage.setItem("acreai_role", data.user.role);
         return true;
       }
     } catch (e) {
@@ -114,19 +114,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser(null);
     setToken(null);
     setRole("Owner");
-    localStorage.removeItem("propvia_ai_user");
-    localStorage.removeItem("propvia_ai_token");
-    localStorage.removeItem("propvia_ai_role");
+    localStorage.removeItem("acreai_user");
+    localStorage.removeItem("acreai_token");
+    localStorage.removeItem("acreai_role");
     router.push("/login");
   };
 
   const updateRole = (newRole: WorkspaceRole) => {
     setRole(newRole);
-    localStorage.setItem("propvia_ai_role", newRole);
+    localStorage.setItem("acreai_role", newRole);
     if (user) {
       const updatedUser = { ...user, role: newRole };
       setUser(updatedUser);
-      localStorage.setItem("propvia_ai_user", JSON.stringify(updatedUser));
+      localStorage.setItem("acreai_user", JSON.stringify(updatedUser));
     }
   };
 

@@ -37,7 +37,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
               <Building2 className="w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="font-extrabold text-xl tracking-tight gradient-text block">Propvia + AI</span>
+              <span className="font-extrabold text-xl tracking-tight gradient-text block">AcreAI</span>
               <span className="text-[10px] text-zinc-500 uppercase tracking-widest font-semibold">Intelligence</span>
             </div>
           </div>
@@ -141,7 +141,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
-        <title>Propvia + AI | Property Intelligence Platform</title>
+        <title>AcreAI | Property Intelligence Platform</title>
         <meta name="description" content="AI-driven full-stack property parsing, conversational RAG contracts explorer, and budget analytics dashboard." />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />

@@ -66,7 +66,7 @@ export default function Login() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="e.g. guest.owner@propvia-portfolio.ai"
+              placeholder="e.g. guest.owner@acreai.io"
               className="w-full glass-input rounded-xl pl-10 pr-4 py-3 text-xs focus:outline-none"
             />
           </div>
@@ -110,9 +110,9 @@ export default function Login() {
         <span className="font-bold text-indigo-400 uppercase tracking-wider block">🔑 Sandbox Cheat-Sheet</span>
         <p>Type these email handles to instantly simulate different roles:</p>
         <ul className="list-disc pl-4 space-y-1 mt-1 text-zinc-400">
-          <li><strong>Owner</strong>: <code>owner@propvia.ai</code> (Full edit permissions)</li>
-          <li><strong>Analyst</strong>: <code>analyst@propvia.ai</code> (Edit files, no delete)</li>
-          <li><strong>Auditor</strong>: <code>auditor@propvia.ai</code> (Read-only, financial graphs hidden)</li>
+          <li><strong>Owner</strong>: <code>owner@acreai.io</code> (Full edit permissions)</li>
+          <li><strong>Analyst</strong>: <code>analyst@acreai.io</code> (Edit files, no delete)</li>
+          <li><strong>Auditor</strong>: <code>auditor@acreai.io</code> (Read-only, financial graphs hidden)</li>
         </ul>
       </div>
 
