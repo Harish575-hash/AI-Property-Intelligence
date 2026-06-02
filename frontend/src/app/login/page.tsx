@@ -105,7 +105,7 @@ export default function Login() {
         </button>
       </form>
 
-      {/* Recruiter Cheat Sheet */}
+      {/* Sandbox Access Cheat-Sheet */}
       <div className="p-4 bg-zinc-950/60 border border-white/5 rounded-2xl space-y-2 text-[10px] text-zinc-500 leading-normal">
         <span className="font-bold text-indigo-400 uppercase tracking-wider block">🔑 Sandbox Cheat-Sheet</span>
         <p>Type these email handles to instantly simulate different roles:</p>

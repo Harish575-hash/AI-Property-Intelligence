@@ -208,7 +208,7 @@ export default function UploadCenter() {
           </form>
         </div>
 
-        {/* Recruiter 1-Click Sandbox Loader */}
+        {/* 1-Click Sandbox Environment Seeder */}
         <div className="glass-panel p-6 rounded-2xl flex flex-col justify-between space-y-6">
           <div>
             <h3 className="font-bold text-white text-base">1-Click Sandbox Loader</h3>

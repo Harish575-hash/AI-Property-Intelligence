@@ -43,7 +43,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setToken(storedToken);
       setRole((storedRole as WorkspaceRole) || "Owner");
     } else {
-      // Mock login default so recruiters aren't blocked by auth forms!
+      // Default developer profile login to facilitate seamless sandbox environment testing
       const defaultUser: UserProfile = {
         id: "demo-user-12345",
         email: "guest.owner@acreai.io",
